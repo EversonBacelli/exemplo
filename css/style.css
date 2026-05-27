@@ -1,0 +1,17 @@
+
+body{
+    background-image: url('https://exemplo-three-tan.vercel.app/img/corda.jpg');
+}
+
+.cards{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    opacity: 0.9;
+}
+
+img{
+    width: 50px;
+    height: 150px;
+}
